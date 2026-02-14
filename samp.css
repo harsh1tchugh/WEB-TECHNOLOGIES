@@ -1,0 +1,35 @@
+ingredients {
+  display: block;
+  font-family:  Lucida Bright;
+  color: #665800;
+  margin: 20px;
+  padding: 15px;
+  border: 2px solid #660700;
+  background-color: #e6f0ff;
+}
+
+title {
+  display: block;
+  font-size: 24px;
+  color: #0674d4;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+price {
+  display: block;
+  background-color: #ccf2ff;
+  padding: 10px;
+  border: 1px dashed #0099cc;
+  margin-bottom: 15px;
+}
+
+cake {
+  display: block;
+  font-size: 16px;
+  color: #d507a9;
+}
+
+line {
+  display: block;
+  margin: 5px 0;

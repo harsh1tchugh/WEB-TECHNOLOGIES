@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Positive, Negative and Zero Count</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 40px;">
+  <h2>Working with Arrays in JavaScript</h2>
+
+  <script>
+    // (a) Accept 10 numbers from the user
+    let numbers = [];
+    for (let i = 0; i < 10; i++) {
+      numbers[i] = parseFloat(prompt("Enter number " + (i + 1) + ":"));
+    }
+
+    // Display all numbers
+    document.write("<h3>(a) Numbers entered:</h3>");
+    document.write(numbers.join(", ") + "<br><br>");
+
+    // (b) Count positives, negatives, and zeros
+    let positiveCount = 0, negativeCount = 0, zeroCount = 0;
+    let positiveNums = [], negativeNums = [];
+
+    for (let i = 0; i < numbers.length; i++) {
+      if (numbers[i] > 0) {
+        positiveCount++;
+        positiveNums.push(numbers[i]);
+      } else if (numbers[i] < 0) {
+        negativeCount++;
+        negativeNums.push(numbers[i]);
+      } else {
+        zeroCount++;
+      }
+    }
+
+    // Display counts
+    document.write("<h3>(b) Counts:</h3>");
+    document.write("Positive numbers: " + positiveCount + "<br>");
+    document.write("Negative numbers: " + negativeCount + "<br>");
+    document.write("Zeros: " + zeroCount + "<br><br>");
+
+    // Display lists
+    document.write("<h3>List of Positive Numbers:</h3>");
+    document.write(positiveNums.length ? positiveNums.join(", ") : "None");
+    document.write("<br><br>");
+
+    document.write("<h3>List of Negative Numbers:</h3>");
+    document.write(negativeNums.length ? negativeNums.join(", ") : "None");
+  </script>
+</body>
+</html>

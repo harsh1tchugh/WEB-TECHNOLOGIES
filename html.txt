@@ -1,0 +1,14 @@
+<html> 
+<head> 
+<title> Image Alignment </title> 
+</head> 
+<body bgcolor="blue"> 
+<h1 align="center">images and alignments</h1> 
+<img src="root.jpg" align="left" height="300px"> 
+<br><br><br><br><br><br><br><br><br><br><br><br> 
+<center>  <img src="plant.jpg" height="250px"> 
+</center> 
+<br> 
+<img src="leaf.jpg" align="right" height="250px"> 
+</body> 
+</html> 

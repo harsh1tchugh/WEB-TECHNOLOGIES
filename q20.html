@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>Factorials in Table Form</title>
+<script>
+function calculateFactorial(n) {
+let factorial = 1;
+for (let i = 1; i <= n; i++) {
+factorial *= i;
+}
+return factorial;
+}
+window.onload = function() {
+let table = "<table border='1'>";
+table += "<tr><th>Number</th><th>Factorial</th></tr>";
+for (let i = 1; i <= 10; i++) {
+table += "<tr><td>" + i + "</td><td>" + calculateFactorial(i) + "</td></tr>";
+}
+table += "</table>";
+document.body.innerHTML = table;
+}
+</script>
+</head>
+<body>
+</body>
+</html>

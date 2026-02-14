@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Input and Display in JavaScript</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 40px;">
+  <h2>Accept and Display Array Elements</h2>
+
+  <script>
+    // Get array size from user
+    let size = parseInt(prompt("Enter the size of the array:"));
+
+    // Create an empty array
+    let arr = [];
+
+    // Accept elements from user
+    for (let i = 0; i < size; i++) {
+      arr[i] = parseInt(prompt("Enter element " + (i + 1) + ":"));
+    }
+
+    // Display all elements
+    document.write("<h3>The array elements are:</h3>");
+    for (let i = 0; i < size; i++) {
+      document.write("Element " + (i + 1) + ": " + arr[i] + "<br>");
+    }
+  </script>
+</body>
+</html>

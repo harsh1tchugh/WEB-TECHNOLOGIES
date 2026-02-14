@@ -1,0 +1,20 @@
+<html> 
+<head> 
+<title>Reverse Of a Number</title> 
+</head> 
+<body> 
+    <h2>Reverse Of a Number</h2> 
+    <button onclick="reverseNumber()">Enter a Number</button> 
+    <script> 
+        function reverseNumber() { 
+            var num = prompt("Enter a number:"); 
+            if(num !== null && num !== "" && !isNaN(num)) { 
+                var reversed = num.toString().split('').reverse().join(''); 
+                alert("Reverse of " + num + " is " + reversed); 
+            } else { 
+                alert("Please enter a valid number!"); 
+            } 
+        } 
+    </script> 
+</body> 
+</html> 

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<script>
+function validateForm() {
+  let fname = document.getElementById("fname").value.toUpperCase();
+  let lname = document.getElementById("lname").value.toUpperCase();
+  let phone = document.getElementById("phone").value;
+  let dob = new Date(document.getElementById("dob").value);
+  let percent = document.getElementById("percent").value;
+
+  // i. Convert name to uppercase
+  document.getElementById("fname").value = fname;
+  document.getElementById("lname").value = lname;
+
+  // ii. Check blank fields
+  if(fname=="" || lname=="" || phone=="" || percent=="" || !dob){
+    alert("All fields are required!");
+    return false;
+  }
+
+  // iii. Phone validation
+  if(isNaN(phone) || phone.length!=10){
+    alert("Phone number must be numeric and 10 digits.");
+    return false;
+  }
+
+  // iv. Calculate Age
+  let today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  document.getElementById("age").value = age;
+
+  // v. Percentage integer only
+  if(percent.includes(".")){
+    percent = Math.round(percent);
+    document.getElementById("percent").value = percent;
+  }
+
+  // vi. Show name & location
+  alert("Form submitted by " + fname + " " + lname + " from " + document.location.href);
+  return true;
+}
+
+function resetForm() {
+  document.getElementById("regForm").reset();
+}
+</script>
+</head>
+<body>
+<h2>Student Registration Form</h2>
+<form id="regForm" onsubmit="return validateForm()" onreset="resetForm()">
+  First Name: <input type="text" id="fname"><br><br>
+  Last Name: <input type="text" id="lname"><br><br>
+  Qualification: <input type="text" id="qual"><br><br>
+  Course: <input type="text" id="course"><br><br>
+  Marks Percentage: <input type="text" id="percent"><br><br>
+  Date of Birth: <input type="date" id="dob"><br><br>
+  Age: <input type="text" id="age" readonly><br><br>
+  Email: <input type="email" id="email"><br><br>
+  Mobile: <input type="text" id="phone"><br><br>
+  <input type="submit" value="Submit">
+  <input type="reset" value="Reset">
+</form>
+</body>
+</html>

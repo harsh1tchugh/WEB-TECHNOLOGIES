@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>  
+<title>Math Functions and Properties</title><script>
+    function showMath() {
+      let x = 25.6, y = -9;
+      let o = "";
+      o += "<b>Math Properties:</b><br>";  o += "PI: " + Math.PI + "<br>";
+      o += "E: " + Math.E + "<br>";
+o += "SQRT2: " + Math.SQRT2 + "<br><br>";
+o += "<b>Math Functions:</b><br>";
+    o += "abs(" + y + ") = " + Math.abs(y) + "<br>";
+o += "ceil(" + x + ") = " + Math.ceil(x) + "<br>";
+ o += "floor(" + x + ") = " + Math.floor(x) + "<br>";
+ o += "round(" + x + ") = " + Math.round(x)"<br>";
+      o += "sqrt(16) = " + Math.sqrt(16) + "<br>";
+     o += "pow(2,3) = " + Math.pow(2,3) + "<br>";
+      o += "max(2,5,8) = " + Math.max(2,5,8) + "<br>"
+;o += "min(2,5,8) = " + Math.min(2,5,8) + "<br>";
+      o += "random() = " + Math.random().toFixed(3) + "<br>";
+  o += "sin(30°) = " + Math.sin(Math.PI/6).toFixed(3) + "<br>";
+      o += "cos(60°) = " + Math.cos(Math.PI/3).toFixed(3) + "<br>";
+ document.getElementById("out").innerHTML = o; }
+  </script>
+</head>
+<body style="font-family:Arial;text-align:center;margin-top:40px;">
+  <h2>JavaScript Math Functions & Properties</h2>
+  <button onclick="showMath()">Show Math Results</button>
+  <div id="out" style="margin-top:20px;text-align:left;display:inline-block;"></div>
+</body>
+</html>

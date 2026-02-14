@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Date Functions</title>
+</head>
+<body>
+<h2>Enter a Date</h2>
+<form id="dateForm">
+<input type="date" id="dateInput" required><br><br>
+<button type="submit">Submit</button>
+</form>
+
+<h3>Formatted Date Outputs:</h3>
+<p id="toStringResult"></p>
+<p id="toUTCStringResult"></p>
+<p id="toLocaleStringResult"></p>
+<p id="getTimeResult"></p>
+<p id="getDayResult"></p>
+<p id="getFullYearResult"></p>
+<p id="getMonthResult"></p>
+<p id="getDateResult"></p>
+
+<script>
+document.getElementById("dateForm").addEventListener("submit", function(event) {
+event.preventDefault();
+
+var inputDate = document.getElementById("dateInput").value;
+var date = new Date(inputDate);
+
+document.getElementById("toStringResult").innerHTML = "<strong>toString():</strong> " + date.toString();
+document.getElementById("toUTCStringResult").innerHTML = "<strong>toUTCString():</strong> " + date.toUTCString();
+document.getElementById("toLocaleStringResult").innerHTML = "<strong>toLocaleString():</strong> " + date.toLocaleString();
+document.getElementById("getTimeResult").innerHTML = "<strong>getTime():</strong> " + date.getTime();
+document.getElementById("getDayResult").innerHTML = "<strong>getDay() (Day of the week):</strong> " + date.getDay();
+document.getElementById("getFullYearResult").innerHTML = "<strong>getFullYear():</strong> " + date.getFullYear();
+document.getElementById("getMonthResult").innerHTML = "<strong>getMonth():</strong> " + date.getMonth();
+document.getElementById("getDateResult").innerHTML = "<strong>getDate():</strong> " + date.getDate();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu Driven Calculator using Switch Case</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 40px;">
+  <h2>Menu Driven Calculator using JavaScript</h2>
+
+  <script>
+    // Display menu
+    document.write("<h3>1. Addition<br>2. Subtraction<br>3. Multiplication<br>4. Division</h3>");
+
+    // Take user's choice
+    let choice = parseInt(prompt("Enter your choice (1-4):"));
+
+    // Take two numbers
+    let a = parseFloat(prompt("Enter first number:"));
+    let b = parseFloat(prompt("Enter second number:"));
+    let result;
+
+    // Perform operation based on choice
+    switch (choice) {
+      case 1:
+        result = a + b;
+        document.write("<h3>Addition = " + result + "</h3>");
+        break;
+
+      case 2:
+        result = a - b;
+        document.write("<h3>Subtraction = " + result + "</h3>");
+        break;
+
+      case 3:
+        result = a * b;
+        document.write("<h3>Multiplication = " + result + "</h3>");
+        break;
+
+      case 4:
+        if (b !== 0) {
+          result = a / b;
+          document.write("<h3>Division = " + result + "</h3>");
+        } else {
+          document.write("<h3>Division by zero not allowed!</h3>");
+        }
+        break;
+
+      default:
+        document.write("<h3>Invalid Choice! Please refresh and enter 1–4.</h3>");
+    }
+  </script>
+</body>
+</html>
+

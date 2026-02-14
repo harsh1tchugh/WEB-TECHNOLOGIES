@@ -1,0 +1,24 @@
+<?xml version ="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="samp.css"?>
+
+  <cakestore>
+     <cake category="Chocolate">
+       <title lang="en">Black Forest</title>
+       <ingredients> Eggless </ingredients>
+       <price>$50.59</price>
+ <image src="C:\Users\Harshit\Downloads\blackforest.jpg"  width="350" height="175"/>
+ </cake>
+  
+   <cake category="Butterscotch">
+      <title lang="en">Bonzana Butterscoth</title>
+      <ingredients>Made with egg </ingredients>
+      <price>$45.89</price>
+
+   </cake>
+
+ <cake category="Red Velvet">
+      <title lang="en">Sugarnested Red Velvet</title>
+       <ingredients>Eggless</ingredients>
+       <price>$47.99</price>
+</cake>
+</cakestore>

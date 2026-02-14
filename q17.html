@@ -1,0 +1,24 @@
+<html> 
+<head> 
+    <title>Alert and Confirm Box</title> 
+</head> 
+<body> 
+    <h2>Alert Box and Confirm Box Example</h2> 
+    <p>Click the buttons below to see how alert and confirm boxes work.</p> 
+    <button onclick="showAlert()">Show Alert Box</button> 
+    <button onclick="showConfirm()">Show Confirm Box</button> 
+    <script> 
+        function showAlert() { 
+            alert("This is an alert box!\nlt simply shows a message."); 
+        } 
+        function showConfirm() { 
+            var result = confirm("Do you want to proceed?"); 
+            if(result) { 
+                alert("You pressed OK!"); 
+            } else { 
+                alert("You pressed Cancel!"); 
+            } 
+        } 
+    </script> 
+</body> 
+</html> 

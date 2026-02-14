@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+  <book>
+    <author>J.K. Rowling</author>
+    <title>Harry Potter</title>
+    <price>500</price>
+  </book>
+  <book>
+    <author>George Orwell</author>
+    <title>1984</title>
+    <price>350</price>
+  </book>
+  <book>
+    <author>Paulo Coelho</author>
+    <title>The Alchemist</title>
+    <price>350</price>
+  </book>
+  <book>
+    <author>APJ Abdul Kalam</author>
+    <title>Wings of Fire</title>
+    <price>250</price>
+  </book>
+  <book>
+    <author>R.K. Narayan</author>
+    <title>Malgudi Days</title>
+    <price>300</price>
+  </book>
+</books>
+
